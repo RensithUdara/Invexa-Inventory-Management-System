@@ -164,7 +164,4 @@ cython_debug/
 output/
 *.xlsx
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
