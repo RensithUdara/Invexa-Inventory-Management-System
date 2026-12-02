@@ -1,3 +1,4 @@
+import utils.transport
 import utils.session
 import customtkinter as ctk
 from gui.ui import InventoryApp
